@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<body>
+<footer th:fragment="main-footer" class="bg-dark text-white py-3">
+    <div class="container">
+        <div class="row">
+            <div class="col-md-6">
+                <h5>Дипломная работа</h5>
+                <p>Государственный Университет Молдовы</p>
+                <p>Факультет Математики и Информатики</p>
+            </div>
+            <div class="col-md-6 text-md-end">
+                <h5>Контакты</h5>
+                <ul class="list-unstyled">
+                    <li><i class="bi bi-envelope me-2"></i> ceaplinschi.roman@gmail.com</li>
+                    <li><i class="bi bi-phone me-2"></i> +373 79 757 735</li>
+                    <li><i class="bi bi-geo-alt me-2"></i> str. Mateevici, 60, Chișinău</li>
+                </ul>
+            </div>
+        </div>
+        <hr class="my-3 bg-light">
+        <div class="text-center">
+            <p class="mb-0">&copy; <span th:text="${#dates.year(#dates.createNow())}"></span> Все права защищены.</p>
+        </div>
+    </div>
+</footer>
+</body>
+</html>
